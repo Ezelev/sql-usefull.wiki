@@ -1,4 +1,8 @@
 # mysql ref
+Select and use database:
+```sql
+USE database_name
+```
 Create database:
 ```sql
 CREATE DATABASE your_database_name;
