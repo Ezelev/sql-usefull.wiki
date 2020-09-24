@@ -1,7 +1,7 @@
 # mysql ref
 Select and use database:
 ```sql
-USE database_name
+USE database_name;
 ```
 Create database:
 ```sql
