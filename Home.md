@@ -21,3 +21,8 @@ Create table:
 ```sql
 CREATE TABLE IF NOT EXISTS desired_table_name (id INT AUTO_INCREMENT PRIMARY KEY, name varchar(255) NOT NULL, path TEXT);
 ```
+
+Insert:
+```sql
+INSERT INTO test_table (column1, column2) VALUES ('value of column1', 'value of column2');
+```
